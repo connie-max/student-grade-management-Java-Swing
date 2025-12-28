@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "App.Main",
+      "projectName": "Student_Information_and_Academic_Records_System_7e55e74c"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "App.Main",
+      "projectName": "Student_Information_and_Academic_Records_System_e6b61b3e"
+    },
+    {
+      "type": "java",
+      "name": "Run App.Main",
+      "request": "launch",
+      "mainClass": "App.Main",
+      "projectName": "Student_Information_and_Academic_Records_System",
+      "classPaths": ["bin", "lib/mysql-connector-j-9.5.0.jar"]
+    }
+  ]
+}
